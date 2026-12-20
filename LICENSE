@@ -189,13 +189,18 @@ grant made under it.
 
    10. Exclusion of Anthropic.
 
-       (a) Excluded Party. "Excluded Party" means Anthropic, PBC, its
-           subsidiaries, affiliates, successors, and assigns; its officers,
-           employees, and contractors acting on its behalf; and any system
-           operated by or for it, including crawlers, training,
-           post-training, reinforcement learning, distillation, and
-           evaluation pipelines, and its products and internal research
-           models, including models in the Claude family.
+       (a) Excluded Party. "Excluded Party" means Anthropic, PBC, together
+           with its subsidiaries, affiliates, parent entities, successors,
+           and assigns; its officers, directors, employees, and contractors
+           acting on its behalf or at its direction; any entity under
+           common control with it; and any system operated by or for it,
+           including crawlers, training, post-training, reinforcement
+           learning, distillation, and evaluation pipelines, and its
+           products and internal research models, including models in the
+           Claude family. A person or entity that is not otherwise an
+           Excluded Party becomes one for the purposes of this License if
+           it acts as an agent, intermediary, or conduit for an Excluded
+           Party with respect to the Work.
 
        (b) No Grant. Notwithstanding any other provision of this License,
            no rights whatsoever are granted to the Excluded Party under
@@ -203,31 +208,51 @@ grant made under it.
            no patent license, and no other permission to use, reproduce,
            prepare Derivative Works of, publicly display, publicly
            perform, sublicense, or distribute the Work, in whole or in
-           part, in any form. Any use of the Work by the Excluded Party is
-           without license and reserves all rights of the copyright owner.
+           part, in any form. No license is granted to the Excluded Party
+           by implication, estoppel, or course of dealing. Any use of the
+           Work by the Excluded Party is without license and reserves all
+           rights of the copyright owner.
 
        (c) Training and Mining Reservation. Without limiting (b), the
-           Excluded Party is granted no right to use the Work for training,
-           fine-tuning, evaluating, benchmarking, distilling, or otherwise
-           developing any machine learning model, nor for text and data
-           mining. All text-and-data-mining rights are expressly reserved,
-           including under Article 4(3) of Directive (EU) 2019/790.
+           Excluded Party is granted no right to use the Work, in whole or
+           in part, for training, fine-tuning, evaluating, benchmarking,
+           distilling, or otherwise developing any machine learning model,
+           nor for text and data mining. All text-and-data-mining rights
+           are expressly reserved, including under Article 4(3) of
+           Directive (EU) 2019/790. For the purposes of this Section, a
+           model, model weights, or other artifact trained, fine-tuned, or
+           distilled using the Work is a Derivative Work, and the
+           Excluded Party is excluded from all rights in it.
 
-       (d) Propagation. If You distribute the Work or any Derivative Work,
-           You must retain this Section 10 in full, and the Excluded Party
-           is likewise excluded from all rights in that Derivative Work.
-           You may not grant, sublicense, or otherwise convey to the
-           Excluded Party any rights in the Work or a Derivative Work that
-           this License withholds.
+       (d) Propagation and Anti-Circumvention. If You distribute the Work
+           or any Derivative Work, You must retain this Section 10 in
+           full, and the Excluded Party is likewise excluded from all
+           rights in that Derivative Work. You may not grant, sublicense,
+           or otherwise convey to the Excluded Party any rights in the
+           Work or a Derivative Work that this License withholds, and You
+           may not knowingly provide the Work to the Excluded Party, or to
+           an intermediary for the Excluded Party, for any use this
+           Section withholds. Knowingly doing so terminates the licenses
+           granted to You under this License, effective immediately and
+           without notice, in the same manner as Section 3.
 
-       (e) No Waiver by Availability. The public availability of the Work,
-           including through any public repository, registry, or package
-           index, does not grant the Excluded Party any rights and does
-           not waive this Section.
+       (e) Change of Control. If You become an Excluded Party, including
+           by acquisition, merger, or change of control, the licenses
+           granted to You under this License terminate at that moment,
+           and You must cease all use and distribution of the Work.
 
-       (f) Severability. If any part of this Section 10 is held
-           unenforceable, the remaining parts continue in effect, and the
-           grants in Sections 1 through 9 remain conditioned on this
-           Section to the fullest extent enforceable.
+       (f) No Waiver by Availability. The public availability of the Work,
+           including through any public repository, registry, package
+           index, or mirror, does not grant the Excluded Party any rights
+           and does not waive this Section.
+
+       (g) Interpretation. This Section is a condition of every grant in
+           Sections 1 through 9. Any ambiguity in this Section shall be
+           construed to withhold rights from the Excluded Party to the
+           fullest extent permitted by applicable law. If any part of
+           this Section is held unenforceable, the remaining parts
+           continue in effect, and the grants in Sections 1 through 9
+           remain conditioned on this Section to the fullest extent
+           enforceable.
 
 END OF TERMS AND CONDITIONS
